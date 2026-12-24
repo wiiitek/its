@@ -13,7 +13,7 @@ allprojects {
 extra["vSpringOpenapi"] = "3.3.0"
 extra["vSpringContract"] = "5.0.3"
 extra["vSpringContractStubRunner"] = "5.0.3"
-extra["vH2db"] = "2.5.252"
+extra["vH2db"] = "2.6.260"
 extra["vExposed"] = "1.6.2"
 extra["vRetrofit"] = "3.0.0"
 extra["vGroovy"] = "6.0.1"
